@@ -1,0 +1,101 @@
+<div class="container">
+
+  <div class="grid_struc">
+    <h3>Date Pipe</h3>
+
+    <div class="grid1">
+      Today's date :- {{ presentDate }}
+    </div>
+
+    <div class="grid1">
+      Short date :- {{ presentDate | date:'shortDate' }} <br />
+      Full date :- {{ presentDate | date:'fullDate' }} <br />
+      Formatted date :- {{ presentDate | date:'M/dd/yyyy' }} <br />
+      Hours & minutes :- {{ presentDate | date:'h:mm' }}
+    </div>
+
+    <div class="grid1">
+      Date Uppercase :- {{ presentDate | date:'fullDate' | uppercase }} <br />
+      Date Lowercase :- {{ presentDate | date:'medium' | lowercase }}
+    </div>
+
+    <div class="grid1">
+      Seconds changing in Time:
+      {{ time$ | async | date:'mediumTime' }}
+    </div>
+  </div>
+
+  <br /><br /><br />
+
+  <div>
+    <h3>Currency Pipe</h3>
+    <p>{{ price | currency }}</p>
+    <p>{{ price | currency:'USD' }}</p>
+  </div>
+
+  <br /><br /><br />
+
+  <div>
+    <h3>Slice Pipe</h3>
+    <h4>Start index :- {{ fruits | slice:2 }}</h4>
+    <h4>Start & end index :- {{ fruits | slice:1:4 }}</h4>
+    <h5>Negative index :- {{ fruits | slice:-2 }}</h5>
+    <h6>Negative start & end :- {{ fruits | slice:-4:-2 }}</h6>
+  </div>
+
+  <br /><br /><br />
+
+  <div style="text-align:center;">
+    <h3>Decimal Pipe</h3>
+    <p>Apply Formatting :- {{ decimalValue | number:'1.1-2' }}</p>
+    <p>Apply Formatting :- {{ decimalValue | number:'2.1-4' }}</p>
+  </div>
+
+  <br /><br /><br />
+
+  <div>
+    <h3>Key Value Pipe</h3>
+    <ul>
+      <li *ngFor="let item of studentInfo | keyvalue">
+        <strong>{{ item.key }}:</strong> {{ item.value }}
+      </li>
+    </ul>
+  </div>
+
+  <br /><br /><br />
+
+  <div>
+    <h3>Percent Pipe</h3>
+    <h4 style="text-align:center;">{{ percentage | percent }}</h4>
+    <h4 style="text-align:center;">
+      Apply Formatting :- {{ percentage | percent:'1.2-2' }}
+    </h4>
+  </div>
+
+  <br /><br /><br />
+
+  <div>
+    <h3>TitleCase Pipe</h3>
+    <p>Original: {{ titleText }}</p>
+    <p>Converted: {{ titleText | titlecase }}</p>
+  </div>
+
+  <br /><br /><br />
+
+  <div>
+    <h3>Lowercase Pipe</h3>
+    <p>{{ lowerText | lowercase }}</p>
+  </div>
+
+  <br /><br /><br />
+
+  <div>
+    <h3>JSON Pipe</h3>
+    <pre>{{ userObject | json }}</pre>
+  </div>
+
+  <br /><br /><br />
+
+  <h2 class="footer">Made by Micko De Dios</h2>
+
+</div>

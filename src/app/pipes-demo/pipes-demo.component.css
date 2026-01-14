@@ -1,0 +1,74 @@
+/* Main container */
+.container {
+  max-width: 800px;
+  margin: 30px auto;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Page title / h2 */
+h2 {
+  text-align: center;
+  color: #1f2937;
+  margin-bottom: 25px;
+}
+
+/* Each pipe section container */
+.grid_struc,
+div h3 + div,
+div h3 {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 18px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Smaller inner grids */
+.grid1 {
+  background-color: #f3f4f6;
+  padding: 12px;
+  margin: 8px 0;
+  border-left: 4px solid #2563eb;
+  border-radius: 4px;
+}
+
+/* Headings */
+h3 {
+  color: #1f2937;
+  margin-bottom: 12px;
+}
+
+/* Paragraphs */
+p, h4, h5, h6 {
+  margin: 8px 0;
+  font-size: 15px;
+}
+
+/* Bold text */
+b, strong {
+  color: #111827;
+}
+
+/* Lists */
+ul {
+  padding-left: 20px;
+}
+
+/* JSON pipe */
+pre {
+  background: #f3f4f6;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  overflow-x: auto;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  margin-top: 30px;
+  padding: 10px;
+  font-size: 14px;
+  color: #374151;
+  border-top: 1px solid #e5e7eb;
+}
